@@ -1,0 +1,13 @@
+# conda env create -f environment.yml && conda activate edgead
+name: edgead
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - pyserial
+  - pytest
+  - pip
+  - pip:
+      - tensorflow>=2.16   # CPU is plenty for an 11k-parameter model
+      - -e .

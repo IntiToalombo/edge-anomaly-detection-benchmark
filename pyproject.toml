@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgead"
+version = "0.1.0"
+description = "Vibration anomaly detection: training and export pipeline for the MCU benchmark"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pyserial>=3.5", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+train = ["tensorflow>=2.16"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["training"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["training"]
