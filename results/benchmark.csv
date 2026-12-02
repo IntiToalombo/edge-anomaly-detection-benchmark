@@ -1,0 +1,5 @@
+board,mcu,runtime,model,precision,feature_ms,inference_ms,total_ms,clock_mhz,flash_kb,ram_kb,active_mw,idle_mw,energy_uj_per_inference,roc_auc,f1,notes
+ESP32-S3 Sense,ESP32-S3 (Xtensa LX7 240 MHz),TFLite Micro + esp-nn,ae96-48-16,int8,,,,240,,,,,,,,
+B-U585I-IOT02A,STM32U585 (Cortex-M33 160 MHz),ST Edge AI / X-CUBE-AI,ae96-48-16,int8,,,,160,,,,,,,,
+STM32N6570-DK,STM32N657 (Cortex-M55 800 MHz + Neural-ART NPU),ST Edge AI (NPU),ae96-48-16,int8,,,,800,,,,,,,,
+STM32N6570-DK,STM32N657 (Cortex-M55 800 MHz),ST Edge AI (CPU only),ae96-48-16,int8,,,,800,,,,,,,,
